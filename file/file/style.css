@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    text-align: center;
+    /* เพิ่ม transition ให้ตอนเปลี่ยนสีพื้นหลังดูนุ่มนวลขึ้น */
+    transition: background-color 0.5s ease; 
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.image-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.image-grid img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+    /* เพิ่ม transition เพื่อให้ตอน hover ภาพค่อยๆ ขยาย */
+    transition: transform 0.3s ease; 
+}
+
+/* เอฟเฟ็กต์ hover รูปภาพ (จากสไลด์ 4) */
+.image-grid img:hover {
+    transform: scale(1.05); /* ขยายภาพขึ้น 5% */
+}
+
+/* การตกแต่งปุ่มพื้นฐาน */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+    color: white; /* ให้ตัวอักษรสีขาวเพื่อตัดกับสีเข้ม */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* กำหนดสีเข้มเป็นสีเริ่มต้นให้กับปุ่มแต่ละคลาส */
+.btn-red { background-color: darkred; }
+.btn-green { background-color: darkgreen; }
+.btn-blue { background-color: darkblue; }
+
+/* เปลี่ยนสีปุ่มเป็นสีอ่อน (ตามโจทย์สไลด์ 2) และเพิ่มเอฟเฟ็กต์ขยายนิดหน่อยตอน hover (สไลด์ 4) */
+.btn-red:hover {
+    background-color: #ff9999;
+    color: black;
+    transform: scale(1.1);
+}
+
+.btn-green:hover {
+    background-color: #99d999;
+    color: black;
+    transform: scale(1.1);
+}
+
+.btn-blue:hover {
+    background-color: #3399ff;
+    color: black;
+    transform: scale(1.1);
+}
